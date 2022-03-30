@@ -5,3 +5,4 @@ A carbon foot print is the total green house gas emission caused by an individua
 
 Conclusion
 Reducing our carbon foot print can help us to live a healthier life style as well as save our money, whatever its cleanes air , a healthier diet or reduced energy bills , these benefits reducing our carbon foot print
+Carbon footprints can be reduced through improving energy efficiency and changing lifestyles and purchasing habits. Switching one's energy and transportation use can have an impact on primary carbon footprints.
