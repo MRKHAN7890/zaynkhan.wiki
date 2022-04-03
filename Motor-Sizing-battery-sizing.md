@@ -1,3 +1,6 @@
+ Activity 1. 
+find the torque required by the motor to pull the mass m.
+
 pulley diameter=10cm.
 
 box is in the shape of solid made up of wood with below dimension.
